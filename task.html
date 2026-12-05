@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    .container{
+
+        background: wheat;
+        width: 100%;
+        
+        display:grid;
+        gap: 10px;
+        grid-template-columns: repeat(autofill,minmax(200px, 1fr));
+
+
+}
+.box{
+    background: gray;
+    padding: 10px;
+    color: aliceblue;
+
+}
+   .a{
+    grid-column: auto / span 2;
+   }
+   .b{
+    grid-column: auto / span 1;
+   }
+    
+
+</style>
+</head>
+
+<body>
+    <div class="container">
+               
+        <div class="box a">a</div>
+        <div class="box b">b</div>
+        <div class="box c">c</div>
+        <div class="box d">d</div>
+        <div class="box c">c</div>
+        <div class="box e">e</div>
+        <div class="box f">f</div>
+        <div class="box g">g</div>
+        <div class="box h">h</div>
+        <div class="box i">i</div>
+        <div class="box j">j</div>
+        <div class="box k">k</div>
+        <div class="box l">l</div>
+        <div class="box m">m</div>
+ 
+        
+    </div>
+</body>
+</html>
