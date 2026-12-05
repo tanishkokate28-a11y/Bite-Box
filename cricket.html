@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<style>
+body {
+  background: #0f172a;
+  font-family: Arial, sans-serif;
+}
+   .heading {
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #1e3a8a,
+        #2563eb
+    );
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    font-weight: bold;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+    background: #0f172a;
+    justify-items: center;
+}
+
+.card {
+  width: 330px;
+  background: #1e293b;
+  border-radius: 18px;
+  overflow: hidden;
+  color: white;
+  border: 1px solid #334155;
+  transition: all 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(37,99,235,0.3);
+}
+
+.player-img {
+  height: 200px;
+  position: relative;
+}
+
+.player-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.country {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #2563eb;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.jersey {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #0f172a;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.card-content {
+  padding: 18px;
+}
+
+.card h1 {
+  font-size: 23px;
+  margin: 0 0 8px;
+}
+
+.age {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.role {
+  color: #60a5fa;
+  margin: 12px 0;
+}
+
+.player-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 18px 0;
+  padding-top: 12px;
+  border-top: 1px solid #334155;
+}
+
+.player-info small {
+  color: #94a3b8;
+}
+
+.player-info h3 {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.profile-btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px;
+  border-radius: 9px;
+  transition: 0.3s;
+}
+
+.profile-btn:hover {
+  background: #1d4ed8;
+}
+
+
+</style>
+
+    
+</head>
+
+<body>
+     <h1 class="heading">Indian Top Scorer Of 
+      
+      
+      Time In Test Cricket</h1>
+    <div class="container">
+   <div class="card">
+
+  <div class="player-img">
+    <img src="./assets/vk.jpg" alt="Virat Kohli">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#18</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Virat Kohli</h1>
+
+    <span class="age">38 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+     
+    </div>
+     
+      
+      
+
+    <a href="https://en.wikipedia.org/wiki/Virat_Kohli"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/srt.jpg" alt="Sachin Tendulkar">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#10</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Sachin Tendulkar</h1>
+
+    <span class="age">53 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/rd.jpg" alt="rd">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#19</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Rahul Dravid</h1>
+
+    <span class="age">53 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Rahul_Dravid"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/sgs.jpg" alt="sg">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#145</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Sunil Gavaskar</h1>
+
+    <span class="age">77 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+
+
+        
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Sunil_Gavaskar"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/vvs.jpg" alt="Vvs">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#22</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Vvs Laxman</h1>
+
+    <span class="age">52 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/VVS_Laxman"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/vs.jpg" alt="Vs">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#44</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Virendra Sehwag</h1>
+
+    <span class="age">48 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Virender_Sehwag"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/ssg.jpg" alt="ssg">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#99</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Sourav Ganguly</h1>
+
+    <span class="age">54 Years Old</span>
+
+    <p class="role">Left Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Sourav_Ganguly"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/cpc.jpg" alt="cpc">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#25</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Cheteshwar Pujara</h1>
+
+    <span class="age">38 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/dv.jpg" alt="dv">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#139</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Dilip Vengsarkar</h1>
+
+    <span class="age">70 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Dilip_Vengsarkar"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+<div class="card">
+
+  <div class="player-img">
+    <img src="./assets/ma.jpg" alt="ma">
+    <span class="country">🇮🇳 INDIA</span>
+    <span class="jersey">#04</span>
+  </div>
+
+  <div class="card-content">
+
+    <h1>Mohammad Azharuddin</h1>
+
+    <span class="age">62 Years Old</span>
+
+    <p class="role">Right Hand Batsman</p>
+
+    <div class="player-info">
+      <div>
+        <small>COUNTRY</small>
+        <h3>India</h3>
+      </div>
+
+      <div>
+        <small>ROLE</small>
+        <h3>Batsman</h3>
+      </div>
+    </div>
+
+    <a href="https://en.wikipedia.org/wiki/Mohammad_Azharuddin"
+       target="_blank"
+       class="profile-btn">
+       View Profile ↗
+    </a>
+
+  </div>
+</div>
+    </div>
+
+
+</body>
+</html>

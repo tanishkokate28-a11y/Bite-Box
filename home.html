@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <style>
+        header {
+            background-color: black;
+            color: white;
+
+            display: flex;
+            justify-content: end;
+            align-items: center;
+        }
+
+        nav ol {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav ol li a {
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        nav ol li a:hover {
+            color: yellow;
+        }
+
+        .imges {
+            display: flex;
+            justify-content: start;
+            gap: 15px;
+
+        }
+
+        .imges>span {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: none;
+            opacity: 1;
+            will-change: transform, opacity;
+            border-radius: inherit;
+            filter: unset;
+            transition: opacity 0.25s, transform 0.25s;
+        }
+
+        .imges>span img {
+            width: 100px;
+
+
+        }
+    </style>
+    <header>
+
+
+        <nav>
+            <ol>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ol>
+        </nav>
+    </header>
+    <section class="ourstry">
+        <h2>Our Story</h2>
+        <p>Every great food journey starts with a simple idea, and BiteBox was born from our love for delicious food and
+            unforgettable flavours.
+
+            We started with a vision to make tasty, quality food accessible to everyone. What began as a passion for
+            great taste turned into a place where food lovers can discover their favourite bites.
+
+            At BiteBox, every recipe tells a story, every flavour creates a memory, and every box is packed with happiness.
+            . We are continuously growing, experimenting with new flavours and bringing smiles to our
+            customers, one bite at a time.
+
+            Our journey is just beginning, and we're excited to share every delicious moment with you!</p>
+    </section>
+    <section>
+        <h2>Today's Feature Dishes</h2>
+        <h4>Inspiration for your first order</h4>
+        <div class="imges">
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/o2_assets/bf2d0e73add1c206aeeb9fec762438111727708719.png"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/o2_assets/d0bd7c9405ac87f6aa65e31fe55800941632716575.png"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/dish_images/ccb7dc2ba2b054419f805da7f05704471634886169.png"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/dish_images/197987b7ebcd1ee08f8c25ea4e77e20f1634731334.png"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/o2_assets/52eb9796bb9bcf0eba64c643349e97211634401116.png"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+            <span><img alt="image"
+                    src="https://b.zmtcdn.com/data/o2_assets/019409fe8f838312214d9211be010ef31678798444.jpeg"
+                    loading="lazy" class="sc-1k93sib-5 ceHgHY"></span>
+        </div>
+    </section>
+</body>
+
+</html>
